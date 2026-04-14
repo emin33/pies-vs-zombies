@@ -1,0 +1,13 @@
+# Reference docs (not needed for deployment)
+Gemini Research.txt
+Primary Game Design Bible.md
+pies_vs_zombies_lore_document.md
+LORE DOC 1 - TAKE WITH A GRAIN OF SALT.txt
+session prompt.txt
+
+# Claude internals
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db

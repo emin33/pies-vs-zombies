@@ -90,10 +90,8 @@ function startLevel(idx) {
         return (pa?.order ?? 99) - (pb?.order ?? 99);
     });
 
-    // Play the appropriate world music
-    const musicMap = { 1: 'world1', 2: 'world2', 3: 'world3', 4: 'world4', 5: 'world5' };
-    const track = musicMap[lv.world] || 'world1';
-    audio.playMusic(`assets/audio/${track}.mp3`, 0.3);
+    // Play world music (single track for now)
+    audio.playMusic('assets/audio/World.mp3', 0.3);
 
     if (lv.chooseSeedCount > 0) {
         chosenSeeds  = [];

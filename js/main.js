@@ -128,12 +128,13 @@ function update(dt) {
     switch (state) {
 
     case S.MENU:
-        if (!_menuMusicStarted) {
-            audio.playMusic('assets/audio/menu.mp3', 0.25);
-            _menuMusicStarted = true;
-        }
         for (const c of clicks) {
             audio.unlock();
+            // Start menu music after first user interaction (browser requires gesture)
+            if (!_menuMusicStarted) {
+                audio.playMusic('assets/audio/menu.mp3', 0.25);
+                _menuMusicStarted = true;
+            }
             if (menuHitStart(c.x, c.y)) {
                 audio.sfxClick();
                 _menuMusicStarted = false;
